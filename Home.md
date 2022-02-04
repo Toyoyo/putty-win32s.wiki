@@ -20,7 +20,9 @@ $ iconv --from utf-8 --to cp1252//TRANSLIT < text | less
 ``` 
 
 ### Irssi
-`/set term_charset cp1252`
+```/set term_charset cp1252
+/set recode_out_default_charset utf-8
+```
 
 Make sure your irssi build is either quite old, or 1.2.1 minimum.
 
