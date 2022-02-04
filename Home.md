@@ -1,10 +1,11 @@
 # Get international characters working (french accents)
+### Disable character translation & use a cp1252 font
 ```
 Set font to: Courier New
 Set translation to: Use font encoding
 ```
 
-# Creating a CP1252 locale on Debian systems.
+### Creating a CP1252 locale on Debian systems.
 ```
 # localedef -f CP1252 -i /usr/share/i18n/locales/en_US /usr/lib/locale/en_US.CP1252
 # mkdir -p /usr/local/share/i18n/
