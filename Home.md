@@ -18,3 +18,10 @@ Set translation to: Use font encoding
 ```
 $ iconv --from utf-8 --to cp1252//TRANSLIT < text | less
 ``` 
+
+### Irssi
+`/set term_charset cp1252`
+
+Make sure your irssi build is either quite old, or 1.2.1 minimum.
+
+cf: https://github.com/irssi/irssi/pull/1057
