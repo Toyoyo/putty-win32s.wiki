@@ -13,3 +13,8 @@ Set translation to: Use font encoding
 # dpkg-reconfigure locales
 # export LANG=en_US.CP1252
 ```
+
+### Reading a text
+```
+$ iconv --from utf-8 --to cp1252//TRANSLIT < text | less
+``` 
